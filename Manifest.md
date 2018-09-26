@@ -1,8 +1,8 @@
 `Name = BIOHAZARD 2: SPEEDRUNNER EDITION`<br />
 `Title = BIOHAZARD(R) 2 PC`<br />
 `Module = test.dll`<br />
-`[OldTimer = 1]`<br />
-`[Japanese = 1]`<br />
+`OldTimer = 1`<br />
+`Japanese = 1`<br />
 `Quickturn = 0`<br />
 Name: name of the mod in the Mod Selector dialog.<br />
 Title: what appears on the title bar of the game window. Leave empty for default game title.<br />
