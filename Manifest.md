@@ -1,5 +1,5 @@
 `Name = BIOHAZARD 2: SPEEDRUNNER EDITION`<br />
-`Title = BIOHAZARD(R) Ø PC`<br />
+`Title = BIOHAZARD(R) 2 PC`<br />
 `Module = test.dll`<br />
 `[OldTimer = 1]`<br />
 `[Japanese = 1]`<br />
