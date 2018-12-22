@@ -12,7 +12,7 @@ Mod-sdk provides native png support for a number of images that would be otherwi
 `common\bin\item_xxx.png`<br />
 * `xxx` (decimal, counting from 000) is the item id.
 ## ADT images
-* data\Title_bg.adt: 320x240 image
+* `data\Title_bg.png`: 320x240 image displayed at the title screen.
 ## FILE images
 Images used for FILE documents throughout the game. They are stored as follows:<br />
 `common\file\filexxU\yy.png`<br />
