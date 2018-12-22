@@ -1,4 +1,4 @@
-Mod-sdk implements a number of XML files to generate on the fly some of the data necessary for quick mod patches, in a human readable format. These are what it currently supports:
+Mod-sdk implements a number of optional XML files to generate on the fly some of the data necessary for quick mod patches, in a human readable format. These are what it currently supports.
 ## interact.xml
 String collection of messages used for in-game prompts and misc messages like door locks.
 ## item.xml
