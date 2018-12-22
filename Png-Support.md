@@ -16,6 +16,8 @@ Mod-sdk provides native png support for a number of images that would be otherwi
 ## ADT images
 The following files can be used to override graphics contained in some ADT files:
 
+* `common\data\clear1.png`: 320x240 image displayed at the result screen for Hunk's scenario.
+* `common\data\clear2.png`: 320x240 image displayed at the result screen for Tofu's scenario.
 * `common\data\color2.png`: 320x240 background of the monitor tuning screen.
 * `common\data\end10.png`: 320x240 image displayed at the result screen for Leon's scenario.
 * `common\data\end11.png`: 320x240 image displayed at the result screen for Claire's scenario.
@@ -23,6 +25,8 @@ The following files can be used to override graphics contained in some ADT files
 * `common\data\gw2.png`: 320x240 disclaimer image.
 * `common\data\result.png`: 320x240 image displayed at the result screen for Extreme Battle.
 * `common\data\room.png`: 320x240 background of the option screen.
+* `common\data\select_b.png`: 320x240 image displayed at the character selection for Extreme Battle.
+* `common\data\sp_e.png`: 320x240 image displayed at the result screen with zombie Brad.
 * `common\data\title_bg.png`: 320x240 image displayed at the title screen.
 * `common\data\title_o.png`: 320x240 image displayed at the title screen for The 4th Survivor.
 * `common\data\title_o2.png`: 320x240 image displayed at the title screen for The To-fu Survivor.
