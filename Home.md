@@ -1,1 +1,2 @@
 # Welcome to the RE2-Mod-SDK wiki!
+Mod-sdk is the extensive mod support implemented into Classic REbirth. It provides support for a number of neat features required to create modifications to Biohazard 2 SourceNext with the DLL on top. In other words you can have a mod on top of the original game without it interfering with the main game in the slightest.
