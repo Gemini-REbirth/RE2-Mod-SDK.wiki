@@ -1,4 +1,4 @@
-Mod-sdk provides native png support for a number of images that would be otherwise a mess to edit. As a matter of fact, this takes away most format limitations caused by the underlying PlayStation format used for conversion, allowing for way more colors and full gradients, also an effective alpha channel. On top of this, modders don't need to deal with that pesky ADT compression.
+Mod-sdk provides native png support for a number of images that would be otherwise a mess to edit. As a matter of fact, this takes away most format limitations caused by the underlying PlayStation format used for conversion, allowing for way 32-bit true colors and full gradients, also an effective alpha channel. On top of this, modders don't need to deal with that pesky ADT compression.
 
 ## Room backgrounds and masks
 320x240 (background) and 256x256 (masks) images used for enviroments. These effectively override whatever is stored inside `common\bin\ROOMCUT.BIN`, allowing a modder to never have to deal with it. Whatever is not overriden can be used as-is from the original backgrounds. They are stored as follows:<br />
