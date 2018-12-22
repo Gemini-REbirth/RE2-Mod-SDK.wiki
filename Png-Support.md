@@ -7,11 +7,15 @@ Mod-sdk provides native png support for a number of images that would be otherwi
 * `x` (hexadecimal, counting from 0) is the STAGE
 * `yy` (hexadecimal, counting from 00) is the ROOM
 * `zz` (decimal counting from 00) is the CAMERA.
+
 ## Item large icons
-112x72 images used when inspecting an item, override the contents of `common\bin\itemdata.bin`. They are stored as follows:<br />
+112x72 images used when inspecting an item, they override the contents of `common\bin\itemdata.bin` in the same fashion as `ROOMCUT.BIN`. They are stored as follows:<br />
 `common\bin\item_xxx.png`<br />
 * `xxx` (decimal, counting from 000) is the item id.
+
 ## ADT images
+
+
 * `common\data\color2.png`: 320x240 background of the monitor tuning screen.
 * `common\data\end10.png`: 320x240 image displayed at the result screen for Leon's scenario.
 * `common\data\end11.png`: 320x240 image displayed at the result screen for Claire's scenario.
@@ -23,6 +27,7 @@ Mod-sdk provides native png support for a number of images that would be otherwi
 * `common\data\title_o.png`: 320x240 image displayed at the title screen for The 4th Survivor.
 * `common\data\title_o2.png`: 320x240 image displayed at the title screen for The To-fu Survivor.
 * `common\data\type00.png`: 320x240 image displayed at the typewriter screen.
+
 ## FILE images
 Images used for FILE documents throughout the game. They are stored as follows:<br />
 `common\file\filexxU\yy.png`<br />
