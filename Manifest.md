@@ -1,4 +1,4 @@
-`manifest.xml` is the only and most necessary file for mod-sdk to list a mod. It holds most of the data necessary to display and retrieve information about a mod.<br />
+`manifest.xml` is the only and most necessary file for mod-sdk to list a mod. It holds all the data necessary to display and retrieve information about a mod.<br />
 
 An example of manifest.txt contents:<br />
 `Name = BIOHAZARD 2: SPEEDRUNNER EDITION`<br />
