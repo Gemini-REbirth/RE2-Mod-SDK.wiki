@@ -1,10 +1,10 @@
-Mod-sdk uses a number of XML files to generate on the fly some of the data necessary for quick mod patches, in a human readable format. These are what it currently supports:
+Mod-sdk implements a number of XML files to generate on the fly some of the data necessary for quick mod patches, in a human readable format. These are what it currently supports:
 ## interact.xml
 String collection of messages used for in-game prompts and misc messages like door locks.
 ## item.xml
 An advanced document that contains information about items, files, maps, and other data. This will provide expansion to data like item combinations, number of file pages, and even alternative names for some items after inspection (i.e. "Precinct Key" > "Spade Key").
 ## movie.xml
-String collection of file names used for movie tables. Use this if your mod requires custom video files.
+String collection of file names used for movie tables. Take advantage of this if your mod requires custom video files.
 ## save.xml
 String collection of messages used exclusively in the typewriter save screen.
 ## system.xml
