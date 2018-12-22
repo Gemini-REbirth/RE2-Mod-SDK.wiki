@@ -15,7 +15,7 @@ Mod-sdk provides native png support for a number of images that would be otherwi
 * `common\data\color2.png`: 320x240 background of the monitor tuning screen.
 * `common\data\end10.png`: 320x240 image displayed at the result screen for Leon's scenario.
 * `common\data\end11.png`: 320x240 image displayed at the result screen for Claire's scenario.
-* `common\data\extitle_o.png`: 320x240 image displayed at the title screen for Extreme Battle.
+* `common\data\extitle.png`: 320x240 image displayed at the title screen for Extreme Battle.
 * `common\data\gw2.png`: 320x240 disclaimer image.
 * `common\data\result.png`: 320x240 image displayed at the result screen for Extreme Battle.
 * `common\data\room.png`: 320x240 background of the option screen.
