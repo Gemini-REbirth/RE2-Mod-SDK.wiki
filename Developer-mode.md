@@ -4,3 +4,5 @@ In order to access developer mode, simply create a folder with your data and giv
 
 ### Note
 Developer mode is currently the best way to debug a module DLL, since you can setup Visual Studio to boot the game directly and breakpoints become functional.
+
+![Dev mode in action to distinguish release mods from dev ones](https://i.imgur.com/wdvrXdI.png)
