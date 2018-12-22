@@ -12,6 +12,9 @@ Mod-sdk provides native png support for a number of images that would be otherwi
 `common\bin\item_xxx.png`<br />
 * `xxx` (decimal, counting from 000) is the item id.
 ## ADT images
+* `common\data\color2.png`: 320x240 background of the monitor tuning screen.
+* `common\data\gw2.png`: 320x240 disclaimer image.
+* `common\data\room.png`: 320x240 background of the option screen.
 * `common\data\title_bg.png`: 320x240 image displayed at the title screen.
 * `common\data\type00.png`: 320x240 image displayed at the typewriter screen.
 ## FILE images
