@@ -3,3 +3,4 @@ Create a mod folder by calling it something like `mod_xxx`, where `xxx` is your 
 
 ## Release mode
 Take contents of your `mod_xxx` folder (not the folder itself, just what's inside it) and compress everything to a 7z archive of the same name. When doing this make sure you're using `s=off` in the parameters, so that it turns off solid archives (they tend to load very slowly by design).
+![](https://i.imgur.com/aI7fVgf.png)
