@@ -1,0 +1,1 @@
+Mod-sdk, your new religion for Resident Evil 2 modding.
