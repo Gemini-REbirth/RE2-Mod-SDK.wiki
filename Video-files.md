@@ -1,0 +1,2 @@
+Mod-sdk provides support for custom video files and mp4 compression for optimized size. In order to create compatible files, use ffmpeg and convert your movies by using the following command line:<br />
+`ffmpeg -i test.avi -preset veryslow -vcodec libx264 -acodec aac test.mp4 -hide_banner`
