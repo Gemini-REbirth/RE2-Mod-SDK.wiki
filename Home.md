@@ -13,3 +13,4 @@ Mod-sdk is the extensive mod support implemented into Classic REbirth. It provid
 
 ## Useful stuff
 * [Developer mode](https://github.com/Gemini-Loboto3/RE2-Mod-SDK/wiki/Developer-mode)
+* [Mod-sdk tools](https://github.com/Gemini-Loboto3/RE2-Mod-tools)
