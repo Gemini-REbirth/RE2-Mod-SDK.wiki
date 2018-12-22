@@ -4,6 +4,7 @@
 `OldTimer = 1`<br />
 `Japanese = 1`<br />
 `Quickturn = 0`<br />
+`SavePath = mod\save<br />
 Name: name of the mod in the Mod Selector dialog.<br />
 Title: what appears on the title bar of the game window. Leave empty for default game title.<br />
 Module: name of the DLL containing any extra code. Leave empty if there is no custom code.<br />
