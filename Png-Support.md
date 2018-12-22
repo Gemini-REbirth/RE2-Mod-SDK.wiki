@@ -2,8 +2,8 @@ Mod-sdk provides native png support for a number of images that would be otherwi
 
 ## Room backgrounds and masks
 320x240 (background) and 256x256 (masks) images used for enviroments. These effectively override whatever is stored inside `common\bin\ROOMCUT.BIN`, allowing a modder to never have to deal with it. Whatever is not overriden can be used as-is from the original backgrounds. They are stored as follows:<br />
-`common\bg\ROOM_xyy_zz.png`<br />
-`common\bg\ROOM_xyy_zz_mask.png`<br />
+`common\bg\ROOM_xyy_zz.png` (320x240 background)<br />
+`common\bg\ROOM_xyy_zz_mask.png` (256x256 mask)<br />
 `x` (hexadecimal, counting from 0) is the STAGE, `yy` (hexadecimal, counting from 00) is the ROOM, `zz` (decimal counting from 00) is the CAMERA.
 ## Item large icons
 112x72 images used when inspecting an item. They are stored as follows:<br />
