@@ -3,4 +3,5 @@ Create a mod folder by calling it something like `mod_xxx`, where `xxx` is your 
 
 ## Release mode
 To release a mod, take the contents of your `mod_xxx` folder (not the folder itself, just what's inside it) created in Developer mode and compress everything to a 7z archive of the same name. When doing this make sure you're using `s=off` in the parameters, so that it turns off solid archives (they tend to load very slowly by design). Use the following settings if you're not sure what to do the first times:
+
 ![](https://i.imgur.com/aI7fVgf.png)
