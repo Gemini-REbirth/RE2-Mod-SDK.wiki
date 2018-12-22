@@ -14,7 +14,7 @@ Mod-sdk provides native png support for a number of images that would be otherwi
 * `xxx` (decimal, counting from 000) is the item id.
 
 ## ADT images
-
+The following files can be used to override graphics contained in some ADT files:
 
 * `common\data\color2.png`: 320x240 background of the monitor tuning screen.
 * `common\data\end10.png`: 320x240 image displayed at the result screen for Leon's scenario.
