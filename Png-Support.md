@@ -4,14 +4,17 @@ Mod-sdk provides native png support for a number of images that would be otherwi
 320x240 (background) and 256x256 (masks) images used for enviroments. These effectively override whatever is stored inside `common\bin\ROOMCUT.BIN`, allowing a modder to never have to deal with it. Whatever is not overriden can be used as-is from the original backgrounds. They are stored as follows:<br />
 `common\bg\ROOM_xyy_zz.png` (320x240 background)<br />
 `common\bg\ROOM_xyy_zz_mask.png` (256x256 mask)<br />
-`x` (hexadecimal, counting from 0) is the STAGE, `yy` (hexadecimal, counting from 00) is the ROOM, `zz` (decimal counting from 00) is the CAMERA.
+* `x` (hexadecimal, counting from 0) is the STAGE
+* `yy` (hexadecimal, counting from 00) is the ROOM
+* `zz` (decimal counting from 00) is the CAMERA.
 ## Item large icons
 112x72 images used when inspecting an item. They are stored as follows:<br />
 `common\bin\item_xxx.png`<br />
-`xxx` (decimal, counting from 000) is the item id.
+* `xxx` (decimal, counting from 000) is the item id.
 ## ADT images
 * data\Title_bg.adt: 320x240 image
 ## FILE images
 Images used for FILE documents throughout the game. They are stored as follows:<br />
 `common\file\filexxU\yy.png`<br />
-`xx` (hexadecimal, counting from 00) is the file number, `yy` (decimal counting from 00) is the page number. First three pages are respectively a blank image (128x128, background fill), the background image of a document (128x128), and the file title (256x256). These are not included in the file page count. For each following page (all in 256x256, though only 256x180 pixels are displayed) add 1 to the respective counter in `item.xml`.
+* `xx` (hexadecimal, counting from 00) is the file number
+* `yy` (decimal counting from 00) is the page number. First three pages are respectively a blank image (128x128, background fill), the background image of a document (128x128), and the file title (256x256). These are not included in the file page count. For each following page (all in 256x256, though only 256x180 pixels are displayed) add 1 to the respective counter in `item.xml`.
