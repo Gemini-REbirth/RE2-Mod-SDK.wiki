@@ -1,17 +1,17 @@
 Mod-sdk provides native png support for a number of images that would be otherwise a mess to edit. As a matter of fact, this takes away most format limitations caused by the underlying PlayStation format used for conversion, allowing for way more colors and full gradients, also an effective alpha channel.
 
 ## Room backgrounds and masks
-320x240 (background) and 256x256 (masks) images used for enviroments. These effectively override whatever is stored inside `common\bin\ROOMCUT.BIN`, allowing a modder to never have to deal with it. Whatever is not overriden can be used as-is from the original backgrounds. They are stored as the following:
+320x240 (background) and 256x256 (masks) images used for enviroments. These effectively override whatever is stored inside `common\bin\ROOMCUT.BIN`, allowing a modder to never have to deal with it. Whatever is not overriden can be used as-is from the original backgrounds. They are stored as the following:<br />
 `common\bg\ROOM_xyy_zz.png`<br />
 `common\bg\ROOM_xyy_zz_mask.png`<br />
 `x` (hexadecimal, counting from 0) is the STAGE, `yy` (hexadecimal, counting from 00) is the ROOM, `zz` (decimal counting from 00) is the CAMERA.
 ## Item large icons
-112x72 images used when inspecting an item. They are stored as the following:
+112x72 images used when inspecting an item. They are stored as the following:<br />
 `common\bin\item_xxx.png`<br />
 `xxx` (decimal, counting from 000) is the item id.
 ## ADT images
 * data\Title_bg.adt: 320x240 image
 ## FILE images
-Images used for FILE documents throughout the game. They are stored as the following:
+Images used for FILE documents throughout the game. They are stored as the following:<br />
 `common\file\filexxU\yy.png`<br />
 `xx` (hexadecimal, counting from 00) is the file number, `yy` (decimal counting from 00) is the page number. First three pages are respectively a blank image (background fill), the background image of a document, and the file title. These are not included in the file page count. For each following page add 1 to the respective counter in `item.xml`.
