@@ -8,11 +8,11 @@ Mod-sdk provides native png support for a number of images that would be otherwi
 * `yy` (hexadecimal, counting from 00) is the ROOM
 * `zz` (decimal counting from 00) is the CAMERA.
 ## Item large icons
-112x72 images used when inspecting an item. They are stored as follows:<br />
+112x72 images used when inspecting an item, override the contents of `common\bin\itemdata.bin`. They are stored as follows:<br />
 `common\bin\item_xxx.png`<br />
 * `xxx` (decimal, counting from 000) is the item id.
 ## ADT images
-* `data\Title_bg.png`: 320x240 image displayed at the title screen.
+* `common\data\Title_bg.png`: 320x240 image displayed at the title screen.
 ## FILE images
 Images used for FILE documents throughout the game. They are stored as follows:<br />
 `common\file\filexxU\yy.png`<br />
