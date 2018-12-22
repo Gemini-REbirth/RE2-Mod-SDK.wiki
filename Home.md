@@ -3,3 +3,5 @@ Mod-sdk is the extensive mod support implemented into Classic REbirth. It provid
 
 ## Where to start
 [How to setup a mod](https://github.com/Gemini-Loboto3/RE2-Mod-SDK/wiki/How-to-setup-a-mod)
+[Manifest file](https://github.com/Gemini-Loboto3/RE2-Mod-SDK/wiki/Manifest-file)
+[https://github.com/Gemini-Loboto3/RE2-Mod-SDK/wiki/Description-file](Description file)
