@@ -14,4 +14,4 @@ Mod-sdk provides native png support for a number of images that would be otherwi
 ## FILE images
 Images used for FILE documents throughout the game. They are stored as follows:<br />
 `common\file\filexxU\yy.png`<br />
-`xx` (hexadecimal, counting from 00) is the file number, `yy` (decimal counting from 00) is the page number. First three pages are respectively a blank image (background fill), the background image of a document, and the file title. These are not included in the file page count. For each following page add 1 to the respective counter in `item.xml`.
+`xx` (hexadecimal, counting from 00) is the file number, `yy` (decimal counting from 00) is the page number. First three pages are respectively a blank image (128x128, background fill), the background image of a document (128x128), and the file title (256x256). These are not included in the file page count. For each following page (all in 256x256, though only 256x180 pixels are displayed) add 1 to the respective counter in `item.xml`.
