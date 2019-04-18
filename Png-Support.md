@@ -39,9 +39,8 @@ Images used for FILE documents throughout the game. They are stored as follows:<
 * `yy` (decimal counting from 00) is the page number. First three pages are respectively a blank image (128x128, background fill), the background image of a document (128x128), and the file title (256x256). These are not included in the file page count. For each following page (all in 256x256, though only 256x180 pixels are displayed) add 1 to the respective counter in `item.xml`.
 
 ## Enemy and player textures
-Textures used for EMD and PLD models. They are stored as follows:<br />
+Textures used for EMD and PLD models. Originally these textures are usually split into 128x256 pages for a maximum size of 512x256 with a palette for each section. In PNG mode there is no need to use palettes, one can use a continuous texture and mod-sdk will take care of splitting it internally. They are stored as follows:<br />
 `PLx\EMDx\EMxyy.png`<br />
 `PLx\PLD\PLyy.png`<br />
 * `x` is the scenario ID, either 0 for Leon or 1 for Claire
-* `yy` (hexadecimal counting from 00) is the entity ID.<p>
-Originally these textures are usually split into 128x256 pages for a maximum size of 512x256 with a palette for each section. In PNG mode there is no need to use palettes, one can use a continuous texture and mod-sdk will take care of splitting it internally.
+* `yy` (hexadecimal counting from 00) is the entity ID.
