@@ -43,5 +43,5 @@ Textures used for EMD and PLD models. They are stored as follows:<br />
 `PLx\EMDx\EMxyy.png`<br />
 `PLx\PLD\PLyy.png`<br />
 * `x` is the scenario ID, either 0 for Leon or 1 for Claire
-* `yy` (hexadecimal counting from 00) is the entity ID.<p />
+* `yy` (hexadecimal counting from 00) is the entity ID.<p>
 Originally these textures are usually split into 128x256 pages for a maximum size of 512x256 with a palette for each section. In PNG mode there is no need to use palettes, one can use a continuous texture and mod-sdk will take care of splitting it internally.
