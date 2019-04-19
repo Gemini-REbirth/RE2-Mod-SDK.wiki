@@ -22,7 +22,7 @@ The following files can be used to override graphics contained in some ADT files
 * `common\data\end10.png`: 320x240 image displayed at the result screen for Leon's scenario.
 * `common\data\end11.png`: 320x240 image displayed at the result screen for Claire's scenario.
 * `common\data\extitle.png`: 320x240 image displayed at the title screen for Extreme Battle.
-* `common\data\font0.png` & `common\data\font.bin0`: projects of there can be found in the gfx folder for practicity's sake. More info about them in `what's this.txt` in the same folder.
+* `common\data\font0.png` & `common\data\font.bin0`: projects of these can be found in the gfx folder here on git for practicity's sake. More info about them in `what's this.txt`.
 * `common\data\gw2.png`: 320x240 disclaimer image.
 * `common\data\result.png`: 320x240 image displayed at the result screen for Extreme Battle.
 * `common\data\room.png`: 320x240 background of the option screen.
