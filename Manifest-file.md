@@ -14,10 +14,8 @@ Name of the mod in the Mod Selector dialog.<br />
 What appears on the title bar of the game window. Leave empty for default game title.<br />
 ## Module
 Name of the DLL containing any extra code. Leave empty if there is no custom code.<br />
-## OldTimer
-Optional, forces 28.97 fps mode.<br />
 ## Japanese
-Optional, overrides INI option and can force the game to work in Japanese or English.<br />
+Optional, overrides INI option and can force the game to work in Japanese or English. Set to 0 to force English, 1 for Japanese, -1 or empty to use DLL setings.<br />
 ## Quickturn
 Optional, overrides INI option for quick turn.<br />
 ## SavePath
