@@ -5,7 +5,6 @@ An example of manifest.txt contents:<br />
 `Name = BIOHAZARD 2: SPEEDRUNNER EDITION`<br />
 `Title = BIOHAZARD(R) 2 PC`<br />
 `Module = test.dll`<br />
-`OldTimer = 1`<br />
 `Japanese = 1`<br />
 `Quickturn = 0`<br />
 `SavePath = mod\save`<br />
