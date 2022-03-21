@@ -21,4 +21,5 @@ struct MAP_STAGE_INFO
   BYTE Room_num;
   char Map;
   WORD File_no;
-};```
+};
+```
