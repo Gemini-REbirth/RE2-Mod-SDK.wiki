@@ -24,7 +24,7 @@ struct MAP_STAGE_INFO
 };
 ```
 
-```cpp
+```
 Address      Data
 0x53EAF8     MAP_STAGE_INFO Map_info0[20]
 0x53EB98     MAP_STAGE_INFO Map_info1[20]  
