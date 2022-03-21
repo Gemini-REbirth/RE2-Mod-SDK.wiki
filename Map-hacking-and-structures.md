@@ -24,12 +24,12 @@ struct MAP_STAGE_INFO
 };
 ```
 
-```
-Address      Data           Type
-0x53EAF8     Map_info0      MAP_STAGE_INFO[20]
-0x53EB98     Map_info1      MAP_STAGE_INFO[20]
-0x53DA28     map_up_floor   BYTE[24]
-0x53DA40     map_down_floor BYTE[24]
+```cpp
+Address      Data
+0x53EAF8     MAP_STAGE_INFO Map_info0[20]
+0x53EB98     MAP_STAGE_INFO Map_info1[20]  
+0x53DA28     BYTE map_up_floor[24]
+0x53DA40     BYTE map_down_floor[24]
 
 Address      Function prototype
 0x4FA240     void St_menu0_map()
