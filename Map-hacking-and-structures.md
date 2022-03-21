@@ -25,7 +25,9 @@ struct MAP_STAGE_INFO
 ```
 
 ```
-Address      Data
-0x53EAF8     Map_info0
-0x53EB98     Map_info1
+Address      Data           Type
+0x53EAF8     Map_info0      MAP_STAGE_INFO[20]
+0x53EB98     Map_info1      MAP_STAGE_INFO[20]
+0x53DA28     map_up_floor   BYTE[24]
+0x53DA40     map_down_floor BYTE[24]
 ```
