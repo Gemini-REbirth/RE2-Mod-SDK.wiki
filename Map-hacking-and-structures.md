@@ -23,3 +23,9 @@ struct MAP_STAGE_INFO
   WORD File_no;
 };
 ```
+
+```
+Address      Data
+0x53EAF8     Map_info0
+0x53EB98     Map_info1
+```
