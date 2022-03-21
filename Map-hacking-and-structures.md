@@ -30,4 +30,12 @@ Address      Data           Type
 0x53EB98     Map_info1      MAP_STAGE_INFO[20]
 0x53DA28     map_up_floor   BYTE[24]
 0x53DA40     map_down_floor BYTE[24]
+
+Address      Function prototype
+0x4FA240     void St_menu0_map()
+0x4FA7D0     void St_init_disp_map()
+0x4FA990     void St_disp_map()
+0x4FAF80     int Check_room_no(int stage, int room)
+0x4FB1C0     int Check_map_no(int map_no, int room)
+0x4FB380     void St_menu1_map()
 ```
